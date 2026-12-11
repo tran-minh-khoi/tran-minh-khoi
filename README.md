@@ -1,16 +1,11 @@
-## Hi there 👋
+## 🏆 Certifications & Achievements
 
-<!--
-**tran-minh-khoi/tran-minh-khoi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <a href="https://www.credly.com/badges/8751a050-d0ad-4097-8ed0-877873616e79/public_url">
+    <img
+      src="https://images.credly.com/size/340x340/images/8751a050-d0ad-4097-8ed0-877873616e79/image.png"
+      alt="Microsoft Pro Badge: GitHub Copilot - Proficient"
+      width="150"
+    />
+  </a>
+</p>
