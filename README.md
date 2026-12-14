@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan="1" align="center">🌐 Web</th>
+    <th colspan="3" align="center">🌐 Web</th>
     <th colspan="1" align="center">💻 Mac / Windows</th>
     <th colspan="3" align="center">📱 Mobile</th>
   </tr>
@@ -10,6 +10,14 @@
     <td align="center" width="110">
       <a href="https://vitenews.com"><img src="assets/vite-news.webp" width="64" height="64" alt="Vite News" /></a><br />
       <sub><b>Vite News</b></sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://visiz.com.vn/vi"><img src="assets/Logo%20Visiz.png" height="64" alt="Visiz" /></a><br />
+      <sub><b>Visiz</b></sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://vivora.vn/vi"><img src="assets/vivora%20pm.png" width="64" height="64" alt="Vivora Property Management" /></a><br />
+      <sub><b>Vivora PM</b></sub>
     </td>
     <td align="center" width="110">
       <a href="https://mktechvn.com/en/satf"><img src="assets/Satf.webp" width="64" height="64" alt="SATF" /></a><br />
