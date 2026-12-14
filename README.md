@@ -1,22 +1,31 @@
-## 📱 My Apps
+## 🚀 Projects
 
 <table>
   <tr>
-    <td align="center" width="120">
-      <img src="assets/Car%20locator.webp" width="72" height="72" alt="Car Locator" /><br />
-      <sub><b>Car Locator</b></sub>
+    <th colspan="1" align="center">🌐 Web</th>
+    <th colspan="1" align="center">💻 Mac / Windows</th>
+    <th colspan="3" align="center">📱 Mobile</th>
+  </tr>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://vitenews.com"><img src="assets/vite-news.webp" width="64" height="64" alt="Vite News" /></a><br />
+      <sub><b>Vite News</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="assets/Satf.webp" width="72" height="72" alt="SATF" /><br />
+    <td align="center" width="110">
+      <a href="https://mktechvn.com/en/satf"><img src="assets/Satf.webp" width="64" height="64" alt="SATF" /></a><br />
       <sub><b>SATF</b></sub>
     </td>
-    <td align="center" width="120">
-      <img src="assets/mk%20widget%20card.webp" width="72" height="72" alt="MK Widget Card" /><br />
+    <td align="center" width="110">
+      <a href="https://mktechvn.com/en/parking-widget"><img src="assets/Car%20locator.webp" width="64" height="64" alt="Parking Widget" /></a><br />
+      <sub><b>Parking Widget</b></sub>
+    </td>
+    <td align="center" width="110">
+      <a href="https://mktechvn.com/en/mk-widget-card"><img src="assets/mk%20widget%20card.webp" width="64" height="64" alt="MK Widget Card" /></a><br />
       <sub><b>MK Widget Card</b></sub>
     </td>
-    <td align="center" width="120">
-      <a href="https://vitenews.com"><img src="assets/vite-news.webp" width="72" height="72" alt="Vite News" /></a><br />
-      <sub><b>Vite News</b></sub>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/vn/app/phatdat-ecitizen/id6743378502"><img src="assets/eCitizen.webp" width="64" height="64" alt="eCitizen" /></a><br />
+      <sub><b>eCitizen</b></sub>
     </td>
   </tr>
 </table>
