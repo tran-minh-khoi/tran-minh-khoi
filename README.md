@@ -6,7 +6,7 @@
     <td align="center" width="84"><a href="https://vitenews.com"><img src="assets/tiles/vite-news.png" width="64" height="64" alt="ViteNews" title="ViteNews" /></a></td>
     <td align="center" width="84"><a href="https://vivora.vn/vi"><img src="assets/tiles/vivora-pm.png" width="64" height="64" alt="Vivora PM" title="Vivora PM" /></a></td>
     <td align="center" width="84"><a href="https://visiz.com.vn/vi"><img src="assets/tiles/visiz.png" width="64" height="64" alt="Visiz" title="Visiz" /></a></td>
-    <td align="center" width="84"><a href="https://loiviet.com"><img src="https://loiviet.com/icon.png" width="64" height="64" alt="Lời Việt" title="Lời Việt" /></a></td>
+    <td align="center" width="84"><a href="https://loiviet.com"><img src="assets/tiles/loi-viet.svg" width="64" height="64" alt="Lời Việt" title="Lời Việt" /></a></td>
   </tr>
   <tr>
     <th align="left">📱 Mobile</th>

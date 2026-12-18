@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="176" height="176" rx="44" fill="#ffffff" stroke="#e1e4e8" stroke-width="2" filter="url(#s)"/>
+  <g transform="translate(100 100) scale(0.92) translate(-100 -100)">
+    <g fill="none" stroke-width="1.6">
+      <g transform="translate(11 11)" stroke="#1fdf94" opacity="0.28">
+        <path d="M44 61h20v59h24v20H44z"/>
+        <path d="M84 61h22l14 47 14-47h22l-26 79h-20z"/>
+      </g>
+      <g transform="translate(5.5 5.5)" stroke="#1fdf94" opacity="0.55">
+        <path d="M44 61h20v59h24v20H44z"/>
+        <path d="M84 61h22l14 47 14-47h22l-26 79h-20z"/>
+      </g>
+    </g>
+    <g fill="#1fdf94">
+      <path d="M44 61h20v59h24v20H44z"/>
+      <path d="M84 61h22l14 47 14-47h22l-26 79h-20z"/>
+    </g>
+  </g>
+</svg>
